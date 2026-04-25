@@ -1,0 +1,111 @@
+import * as React from "react";
+import Svg, { Defs, Path, Use } from "react-native-svg";
+import type { SvgProps } from "react-native-svg";
+const SvgAus = (props: SvgProps) => (
+  <Svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlnsXlink="http://www.w3.org/1999/xlink"
+    viewBox="0 0 30240 15120"
+    {...props}
+  >
+    <Defs>
+      <Path
+        id="aus_svg__a"
+        d="m0-9 1.736 5.396 5.3-2.007L3.9-.891l4.874 2.894-5.647.491.778 5.615L0 4l-3.905 4.109.778-5.615-5.647-.491L-3.9-.89l-3.136-4.721 5.3 2.007z"
+      />
+      <Path
+        id="aus_svg__b"
+        d="m0-9 2.351 5.764 6.209.455-4.756 4.017L5.29 7.281 0 4l-5.29 3.281 1.486-6.045L-8.56-2.78l6.209-.455z"
+      />
+    </Defs>
+    <Path
+      d="M0 0h30240v15120H0z"
+      style={{
+        fill: "#00008b",
+      }}
+    />
+    <Use
+      xlinkHref="#aus_svg__a"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(252 0 0 252 7560 11340)"
+    />
+    <Use
+      xlinkHref="#aus_svg__a"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(120 0 0 120 22680 12600)"
+    />
+    <Use
+      xlinkHref="#aus_svg__a"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(120 0 0 120 18900 6615)"
+    />
+    <Use
+      xlinkHref="#aus_svg__a"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(120 0 0 120 22680 2520)"
+    />
+    <Use
+      xlinkHref="#aus_svg__a"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(120 0 0 120 26040 5607)"
+    />
+    <Use
+      xlinkHref="#aus_svg__b"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(70 0 0 70 24192 8190)"
+    />
+    <Path
+      d="M6300 0h2520v2520h6300v2520H8820v2520H6300V5040H0V2520h6300z"
+      style={{
+        fill: "#fff",
+      }}
+    />
+    <Path
+      id="aus_svg__c"
+      d="M0 0h1690.467L15120 6714.766V7560h-1690.467L0 845.234z"
+      style={{
+        fill: "#fff",
+      }}
+    />
+    <Use
+      xlinkHref="#aus_svg__c"
+      style={{
+        fill: "#fff",
+      }}
+      transform="matrix(-1 0 0 1 15120 0)"
+    />
+    <Path
+      d="M6804 0h1512v3024h6804v1512H8316v3024H6804V4536H0V3024h6804z"
+      style={{
+        fill: "red",
+      }}
+    />
+    <Path
+      id="aus_svg__d"
+      d="m0 0 5040 2520H3913.022L0 563.49zm15120 0h-1126.978l-5040 2520H10080z"
+      style={{
+        fill: "red",
+      }}
+    />
+    <Use
+      xlinkHref="#aus_svg__d"
+      style={{
+        fill: "red",
+      }}
+      transform="rotate(180 7560 3780)"
+    />
+  </Svg>
+);
+export default SvgAus;

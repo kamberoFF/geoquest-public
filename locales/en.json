@@ -1,0 +1,774 @@
+{
+  "tabs": {
+    "map": "Map",
+    "trips": "Trips",
+    "passport": "Passport",
+    "gallery": "Gallery",
+    "settings": "Settings"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "tryAgain": "Try Again",
+    "loading": "Loading...",
+    "somethingWentWrong": "Something went wrong",
+    "loadError": "Something went wrong. Please try again.",
+    "searchPlaceholder": "Search...",
+    "redirecting": "Redirecting...",
+    "checkingAccount": "Checking your account...",
+    "pleaseWaitSession": "Please wait while we confirm your session.",
+    "takingYouRight": "Taking you to the right screen.",
+    "couldntContinue": "We couldn't continue right now. Please try again."
+  },
+  "settings": {
+    "sections": {
+      "account": "ACCOUNT",
+      "preferences": "PREFERENCES",
+      "regionsBorders": "REGIONS & BORDERS",
+      "supportLegal": "SUPPORT & LEGAL"
+    },
+    "rows": {
+      "changeName": "Change Name",
+      "linkAccount": "Link Account",
+      "changePassword": "Change Password",
+      "deleteAccount": "Delete Account",
+      "appearance": "Appearance",
+      "language": "Language",
+      "unitedKingdom": "United Kingdom",
+      "disputedTerritories": "Disputed Territories",
+      "countingContinents": "Counting Continents",
+      "helpSupport": "Help & Support",
+      "termsOfService": "Terms of Service",
+      "privacyPolicy": "Privacy Policy"
+    },
+    "theme": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "ukMode": {
+      "unified": "As 1 country",
+      "countries": "As 4 countries"
+    },
+    "languagePicker": {
+      "title": "Language",
+      "auto": "Auto (Device)",
+      "english": "English",
+      "bulgarian": "Български"
+    },
+    "modals": {
+      "appearance": {
+        "title": "Appearance"
+      },
+      "changeName": {
+        "title": "Change Name",
+        "subtitle": "Choose a unique display name."
+      }
+    },
+    "alerts": {
+      "signOut": {
+        "title": "Sign Out",
+        "message": "Are you sure you want to sign out?",
+        "confirm": "Sign Out"
+      },
+      "deleteAccount": {
+        "title": "Delete Account",
+        "message": "This will permanently delete your account and all associated data. This action cannot be undone.",
+        "confirm": "Delete"
+      }
+    },
+    "buttons": {
+      "logOut": "Log Out"
+    },
+    "fallbacks": {
+      "displayName": "User"
+    },
+    "placeholders": {
+      "yourName": "Enter your name"
+    },
+    "accessibility": {
+      "editPhoto": "Edit profile photo",
+      "logOut": "Log out"
+    },
+    "accessibilityHints": {
+      "changeNameRow": "Opens the form to change your display name",
+      "linkAccountRow": "Opens account linking options",
+      "changePasswordRow": "Opens the form to update your password",
+      "deleteAccountRow": "Opens a confirmation to permanently delete your account",
+      "helpSupportRow": "Opens your email app to contact support",
+      "termsRow": "Opens the Terms of Service in your browser",
+      "privacyRow": "Opens the Privacy Policy in your browser",
+      "avatarButton": "Opens options to choose or remove your profile photo",
+      "appearanceRow": "Opens the theme selection menu",
+      "languageRow": "Opens the language selection menu",
+      "ukModeRow": "Opens UK country counting mode",
+      "disputedTerritoriesRow": "Opens disputed territories settings",
+      "countingContinentsRow": "Opens transcontinental country settings",
+      "logoutButton": "Opens a confirmation dialog to sign out of your account"
+    },
+    "toasts": {
+      "nameUpdated": "Name updated successfully",
+      "passwordUpdated": "Password updated successfully",
+      "emailVerificationSent": "Verification email sent! Please check your inbox to finish linking.",
+      "profilePictureUpdated": "Profile picture updated",
+      "profilePictureRemoved": "Profile picture removed"
+    },
+    "errors": {
+      "failedSignOut": "Failed to sign out. Please try again.",
+      "failedChangeTheme": "Failed to change theme.",
+      "failedChangeLanguage": "Failed to change language.",
+      "failedOpenEmail": "Could not open email app. Please email us at {{email}}",
+      "failedOpenTerms": "Could not open Terms of Service.",
+      "failedOpenPrivacy": "Could not open Privacy Policy.",
+      "failedUpdateProfilePic": "Failed to update profile picture",
+      "failedRemoveProfilePic": "Failed to remove profile picture",
+      "failedDeleteAccount": "Failed to delete account. Please try again."
+    },
+    "validation": {
+      "nameTooShort": "Name must be at least 2 characters long",
+      "nameSameAsCurrent": "New name cannot be the same as current name",
+      "nameTaken": "Username is already taken",
+      "failedUpdateName": "Failed to update name",
+      "failedUpdatePassword": "Failed to update password",
+      "failedLinkAccount": "Failed to link account. Please try again."
+    }
+  },
+  "auth": {
+    "signUpTitle": "Sign up to GeoQuest",
+    "logInTitle": "Log in to GeoQuest",
+    "signUpHeader": "Sign Up",
+    "logInHeader": "Log In",
+    "email": "Email",
+    "emailAddress": "Email address",
+    "password": "Password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "confirmPassword": "Confirm Password",
+    "alreadyHaveAccount": "Already have an account?",
+    "accountHelp": "Account help",
+    "accountHelpTitle": "Account Help",
+    "signUp": "Sign Up",
+    "signingUp": "Signing Up...",
+    "logIn": "Log in",
+    "loggingIn": "Logging in...",
+    "continueWithEmail": "Continue with email",
+    "continueAsGuest": "Continue as a guest",
+    "continuing": "Continuing...",
+    "continue": "Continue",
+    "continueToLogin": "Continue to Login",
+    "backToLogin": "Back to Login",
+    "sendPasswordReset": "Send password reset email",
+    "resendVerification": "Resend verification email",
+    "welcomeTitle": "Welcome to GeoQuest!",
+    "welcomeSubtitle": "Your personal travel journal.",
+    "confirmingEmail": "Confirming Email",
+    "confirmingEmailDesc": "Please wait while we verify your email address...",
+    "emailConfirmed": "Email Confirmed!",
+    "emailConfirmedDesc": "Your email has been successfully verified. You can now sign in to your account.",
+    "invalidLink": "Invalid Link",
+    "confirmationFailed": "Confirmation Failed",
+    "invalidLinkDesc": "The confirmation link is invalid or has expired. Please request a new confirmation email.",
+    "confirmationFailedDesc": "An error occurred while confirming your email. The link may have expired or already been used.",
+    "selectConfirmationType": "What are you confirming?",
+    "selectConfirmationTypeDesc": "We couldn't determine the type of confirmation from the link. Please select what you're verifying.",
+    "confirmTypeSignup": "New Account",
+    "confirmTypeEmailChange": "Email Address Change",
+    "resetPassword": "Reset Password",
+    "resetPasswordDesc": "Enter your new password below.",
+    "verifyingLink": "Verifying Link",
+    "verifyingLinkDesc": "Please wait while we verify your password reset link...",
+    "updatingPassword": "Updating Password",
+    "updatingPasswordDesc": "Please wait while we update your password...",
+    "passwordUpdated": "Password Updated!",
+    "passwordUpdatedDesc": "Your password has been successfully changed. You can now sign in with your new password.",
+    "verificationFailed": "Verification Failed",
+    "verificationFailedDesc": "The password reset link has expired or has already been used. Please request a new one.",
+    "linkAccount": "Link Account",
+    "linkAccountDesc": "Create an account to save your progress and access it from other devices.",
+    "link": "Link",
+    "linkingAccount": "Linking account",
+    "updatePassword": "Update Password",
+    "toasts": {
+      "checkEmail": "Check your email to confirm your account!",
+      "welcomeBack": "Welcome back!",
+      "loginFailed": "Login failed. Please try again.",
+      "signUpFailed": "Sign up failed. Please try again.",
+      "passwordResetSent": "If an account exists for that email, you'll receive a password reset email shortly.",
+      "verificationSent": "If an account exists for that email, you'll receive a verification email shortly.",
+      "requestFailed": "Request failed. Please try again later.",
+      "failedGuest": "Failed to continue as guest",
+      "failedGoogle": "Google sign-in failed",
+      "failedFacebook": "Facebook sign-in failed",
+      "failedUpdatePassword": "Failed to update password."
+    },
+    "accessibility": {
+      "signUp": "Sign up",
+      "signingUp": "Signing up",
+      "signUpHint": "Creates a new account with the entered email and password",
+      "logIn": "Log in",
+      "loggingIn": "Logging in",
+      "logInHint": "Signs in with the entered email and password",
+      "alreadyHaveAccount": "Already have an account",
+      "alreadyHaveAccountHint": "Navigates to the login screen",
+      "accountHelp": "Account help",
+      "accountHelpHint": "Opens account recovery and verification email actions",
+      "sendPasswordResetHint": "Sends a password reset email to the entered address",
+      "resendVerificationHint": "Resends the account verification email to the entered address",
+      "closeAccountHelp": "Close account help",
+      "closeAccountHelpHint": "Closes the email actions dialog",
+      "cancelAccountLinking": "Cancel account linking",
+      "cancelAccountLinkingHint": "Closes the dialog without linking your account",
+      "linkAccount": "Link account",
+      "linkAccountHint": "Creates a permanent account using the entered email and password"
+    }
+  },
+  "validation": {
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email address",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "confirmPasswordRequired": "Please confirm your password",
+    "fieldRequired": "This field is required",
+    "emailAlreadyInUse": "Email already in use",
+    "invalidLinkExpired": "The confirmation link is invalid or has expired.",
+    "resetLinkExpired": "The password reset link has expired or has already been used.",
+    "endDateAfterStart": "End date must be after start date.",
+    "nameTooShort": "{{field}} must be at least {{min}} characters long.",
+    "transportRequired": "Transport type is required.",
+    "transportInvalid": "Transport type is invalid.",
+    "tripDatesRequired": "Trip dates are required.",
+    "tripDatesInvalid": "Trip dates are invalid.",
+    "countryCodeRequired": "Country code is required.",
+    "countryIsoRequired": "Country ISO A3 code is required.",
+    "continentRequired": "Continent is required.",
+    "countryNameRequired": "Country name is required.",
+    "countryIdRequired": "Country ID is required.",
+    "countryTypeRequired": "Country type is required.",
+    "mustBeSixChars": "Must be at least 6 characters"
+  },
+  "errors": {
+    "auth": {
+      "invalidCredentials": "Invalid email or password.",
+      "emailNotConfirmed": "Please verify your email before logging in.",
+      "tooManyRequests": "Too many requests. Please wait a moment and try again.",
+      "requestTimeout": "Request timed out. Please try again.",
+      "networkFailed": "Network request failed. Please check your connection and try again.",
+      "samePassword": "New password must be different from your current password."
+    },
+    "country": {
+      "hasTripLinked": "Cannot remove place linked to a trip. Remove the trip first.",
+      "noPermission": "You do not have permission to do that. Please sign in again.",
+      "requestTimeout": "Request timed out. Please try again.",
+      "networkFailed": "Network request failed. Please check your connection and try again.",
+      "invalidData": "Place data is invalid. Please review it and try again.",
+      "defaultFallback": "Something went wrong. Please try again."
+    },
+    "gallery": {
+      "uploadCancelled": "Upload cancelled.",
+      "noPermission": "You do not have permission to manage gallery items right now. Please sign in again.",
+      "requestTimeout": "Gallery request timed out. Please try again.",
+      "networkFailed": "Network request failed. Please check your connection and try again.",
+      "noData": "The gallery request completed, but no data was returned. Please try again.",
+      "defaultFallback": "Something went wrong. Please try again."
+    },
+    "trip": {
+      "syncNotSetUp": "Trips sync is not set up in the database yet. Apply the sync migration and try again.",
+      "noPermission": "You do not have permission to do that. Please sign in again.",
+      "networkFailed": "Network error — check your connection and try again.",
+      "requestTimeout": "The request took too long. Please try again.",
+      "defaultFallback": "Something went wrong. Please try again."
+    }
+  },
+  "trips": {
+    "emptyTitle": "No trips yet",
+    "emptySubtext": "Tap below to log your first adventure",
+    "noMatches": "No matches",
+    "noMatchesSubtext": "Try a different search term",
+    "failedRefresh": "Failed to refresh trips. Please try again.",
+    "failedLoad": "Failed to load trips",
+    "addTrip": "Add Trip",
+    "editTrip": "Edit Trip",
+    "daysLabel": "days",
+    "accessibility": {
+      "addTrip": "Add trip",
+      "addTripHint": "Opens the form to create a new trip",
+      "retryLoading": "Retry loading trips",
+      "retryHint": "Attempts to fetch your trips again"
+    }
+  },
+  "gallery": {
+    "failedRefresh": "Failed to refresh gallery. Please try again.",
+    "failedLoad": "Failed to load gallery",
+    "addPhotos": "Add Photos",
+    "emptyTitle": "No photos yet",
+    "emptySubtext": "Tap the button below to add photos to your trips",
+    "accessibility": {
+      "addPhotos": "Add photos",
+      "addPhotosHint": "Opens the flow to add photos to a trip"
+    },
+    "edit": {
+      "titleEdit": "Edit Photos",
+      "titleAdd": "Add Photos",
+      "deleteAllLabel": "Remove all photos",
+      "deleteAllHint": "Deletes every photo attached to this trip",
+      "permissionRequired": "Photo library permission is required to add images.",
+      "permissionAlertTitle": "Photo Library Access Required",
+      "permissionOpenSettings": "Open Settings",
+      "couldNotReadImages": "Could not read selected images. Please try again.",
+      "addedPhotos_one": "Added {{count}} photo",
+      "addedPhotos_other": "Added {{count}} photos",
+      "allPhotosRemoved": "All photos removed",
+      "photosLabel": "Photos",
+      "noPhotosYet": "No photos yet \u2014 tap below to add some",
+      "cancellingUpload": "Cancelling upload\u2026",
+      "uploadingPhotos": "Uploading photos\u2026",
+      "addPhotosRemaining": "Add Photos ({{count}} left)",
+      "limitReached": "Limit Reached",
+      "addPhotosLabel": "Add photos",
+      "limitReachedLabel": "Photo upload limit reached",
+      "addPhotosHint": "Opens the photo library to select trip images",
+      "failedLoadPhotos": "Failed to load photos",
+      "retry": "Retry",
+      "retryLabel": "Retry loading photos",
+      "retryHint": "Attempts to fetch trip photos again",
+      "cancelUploadTitle": "Cancel Upload?",
+      "cancelUploadMessage": "Photos are still uploading. Any already-uploaded photos from this batch will be removed.",
+      "keepUploading": "Keep Uploading",
+      "cancelUpload": "Cancel Upload",
+      "removePhotoTitle": "Remove Photo",
+      "removePhotoMessage": "This photo will be permanently deleted. This cannot be undone.",
+      "remove": "Remove",
+      "removeAllTitle": "Remove All Photos",
+      "removeAllMessage_one": "This will permanently delete all {{count}} photo for this trip. This cannot be undone.",
+      "removeAllMessage_other": "This will permanently delete all {{count}} photos for this trip. This cannot be undone.",
+      "removeAll": "Remove All",
+      "failedLoadTrips": "Failed to load trips.",
+      "daysCount": "{{count}}d"
+    },
+    "tripSelector": {
+      "heading": "Select a trip",
+      "subheading": "Choose which trip these photos belong to",
+      "failedLoadTitle": "Failed to load trips",
+      "noMatchingTrips": "No matching trips",
+      "noTripsAvailable": "No trips available. Create a trip first.",
+      "retryLabel": "Retry loading trip choices",
+      "retryHint": "Attempts to fetch the available trips again"
+    },
+    "sectionCard": {
+      "andMore": "and {{count}} more \u2192"
+    },
+    "sectionHeader": {
+      "photoCount_one": "{{count}} photo",
+      "photoCount_other": "{{count}} photos"
+    },
+    "imageThumbnail": {
+      "viewImage": "View image",
+      "failed": "Failed"
+    }
+  },
+  "passport": {
+    "yourPassport": "YOUR PASSPORT",
+    "trips": "trips",
+    "countries": "countries",
+    "days": "days",
+    "cities": "cities",
+    "percentExplored": "% of the world explored",
+    "citiesStat": "CITIES",
+    "continentsStat": "CONTINENTS",
+    "ofTheWorld": "OF THE WORLD",
+    "countriesAndTerritories": "Countries & Territories",
+    "visited": "visited",
+    "noCountriesYet": "No countries visited yet",
+    "andMore": "and {{count}} more\u2026",
+    "viewFullList": "VIEW FULL LIST",
+    "tripsOverview": "Trips Overview",
+    "tripsStat": "TRIPS",
+    "daysStat": "DAYS",
+    "countriesStat": "countries",
+    "citiesOverview": "cities",
+    "continentsOverview": "continents",
+    "percentOfWorld": "% of the world",
+    "viewDetailedMetrics": "VIEW DETAILED METRICS",
+    "failedLoad": "Failed to load passport data. Please try again later.",
+    "failedReload": "Failed to reload. Please try again.",
+    "failedLoadTitle": "Failed to load passport",
+    "failedLoadSubtitle": "We couldn't load your travel data.",
+    "accessibility": {
+      "viewCountries": "View full visited countries list",
+      "viewCountriesHint": "Opens the complete list of countries and territories you have visited",
+      "viewMetrics": "View detailed trip metrics",
+      "viewMetricsHint": "Opens detailed trip statistics and travel metrics",
+      "retryLoading": "Retry loading passport"
+    }
+  },
+  "tripDetails": {
+    "failedLoadNote": "Failed to load trip note. You can still edit and save.",
+    "sections": {
+      "whereYouWent": "WHERE YOU WENT",
+      "yourJourney": "YOUR JOURNEY",
+      "howYouTraveled": "HOW YOU TRAVELED",
+      "notes": "NOTES"
+    },
+    "dateLabels": { "start": "START", "end": "END" },
+    "durationBadge": "{{count}}d",
+    "actions": {
+      "tapToSelect": "Tap to select",
+      "saveChanges": "Save Changes",
+      "addTrip": "Add Trip",
+      "done": "Done"
+    },
+    "datePickerTitles": {
+      "startDate": "Start date",
+      "endDate": "End date"
+    },
+    "notePlaceholder": "Write something about this trip...",
+    "loadingNote": "Loading note...",
+    "deleteAlert": {
+      "title": "Delete trip?",
+      "message": "This cannot be undone.",
+      "confirm": "Delete"
+    },
+    "transport": {
+      "plane": "Plane",
+      "train": "Train",
+      "car": "Car",
+      "bus": "Bus"
+    }
+  },
+  "visitedCountries": {
+    "percentExplored": "{{percent}}% explored",
+    "searchPlaceholder": "Search countries\u2026",
+    "noMatches": "No matches",
+    "noMatchesSubtext": "Try a different search term.",
+    "startExploring": "Start exploring!",
+    "startExploringSubtext": "Track your first country to see it here.",
+    "trackCountry": "Track Country",
+    "somethingWentWrong": "Something went wrong",
+    "couldntLoadCountries": "We couldn't load your countries.",
+    "loadingCountries": "Loading countries\u2026",
+    "accessibility": {
+      "viewMetrics": "View {{name}} metrics",
+      "viewMetricsHint": "Opens detailed metrics for this country",
+      "trackCountry": "Track a country"
+    }
+  },
+  "countryMetrics": {
+    "loadingStats": "Loading country stats...",
+    "explored": "Explored",
+    "noCitiesYet": "No cities explored yet",
+    "noCitiesSubtext": "Start tracking cities you visit in this country to see them here.",
+    "visitedCities": "Visited Cities",
+    "trip_one": "trip",
+    "trip_other": "trips",
+    "day_one": "day",
+    "day_other": "days",
+    "accessibility": {
+      "retryLoading": "Retry loading country stats"
+    }
+  },
+  "countingContinents": {
+    "header": "Some countries span multiple continents.",
+    "subheader": "You can choose which continent should be used for these countries when displaying your travel statistics.",
+    "saved": "Continent preferences updated",
+    "failedSave": "Failed to save. Please try again.",
+    "accessibility": {
+      "save": "Save continent preferences",
+      "saveHint": "Saves your selections and returns to settings"
+    },
+    "continentLabels": {
+      "northAmerica": "N. America",
+      "southAmerica": "S. America",
+      "europe": "Europe",
+      "asia": "Asia",
+      "africa": "Africa",
+      "both": "Both"
+    }
+  },
+  "disputedTerritories": {
+    "header": "Choose how disputed regions appear on the map and in your stats.",
+    "subheader": "We don't take sides \u2014 this feature only exists to respect everyone's perspective.",
+    "saved": "Disputed territory preferences updated",
+    "failedSave": "Failed to save. Please try again.",
+    "accessibility": {
+      "save": "Save disputed territory preferences",
+      "saveHint": "Saves your selections and returns to settings"
+    }
+  },
+  "selectCountry": {
+    "searchPlaceholder": "Search countries or cities\u2026",
+    "noPlacesFound": "No places found",
+    "loadingCountries": "Loading countries...",
+    "searchPrompt": "Search countries or cities to get started",
+    "dbError": "Search data is unavailable. Please restart the app.",
+    "queryError": "Could not load results.",
+    "resultCount_one": "{{count}} result",
+    "resultCount_other": "{{count}} results",
+    "accessibility": {
+      "selectCountry": "Select country {{name}}",
+      "selectCity": "Select city {{city}}, {{country}}",
+      "selectHint": "Returns to trip details with this destination selected"
+    }
+  },
+  "regions": {
+    "territories": {
+      "crimea": "Crimea",
+      "palestine": "Palestine",
+      "taiwan": "Taiwan"
+    },
+    "countries": {
+      "ukraine": "Ukraine",
+      "russia": "Russia",
+      "israel": "Israel",
+      "china": "China",
+      "azerbaijan": "Azerbaijan",
+      "cyprus": "Cyprus",
+      "egypt": "Egypt",
+      "georgia": "Georgia",
+      "kazakhstan": "Kazakhstan",
+      "panama": "Panama",
+      "turkiye": "T\u00fcrkiye"
+    },
+    "continents": {
+      "europe": "Europe",
+      "asia": "Asia",
+      "africa": "Africa",
+      "northAmerica": "North America",
+      "southAmerica": "South America",
+      "both": "Both"
+    }
+  },
+  "nav": {
+    "tripsPassport": "Trips Passport",
+    "countryMetrics": "Country Metrics",
+    "visitedCountries": "Visited Countries",
+    "selectCountry": "Select Country",
+    "unitedKingdom": "United Kingdom",
+    "disputedTerritories": "Disputed Territories",
+    "countingContinents": "Counting Continents",
+    "addCountry": "Add country"
+  },
+  "components": {
+    "changePassword": {
+      "title": "Change Password",
+      "subtitle": "Choose a strong password with at least 6 characters.",
+      "newPassword": "New password",
+      "confirmPassword": "Confirm new password",
+      "accessibility": {
+        "cancelLabel": "Cancel password change",
+        "cancelHint": "Closes the dialog without updating your password",
+        "saveLabel": "Save password",
+        "saveHint": "Updates your password with the entered values"
+      }
+    },
+    "inputModal": {
+      "accessibility": {
+        "cancelHint": "Closes the dialog without saving changes",
+        "saving": "Saving",
+        "saveHint": "Saves the entered value"
+      }
+    },
+    "progressRing": {
+      "of": "of"
+    }
+  },
+  "tripsMetrics": {
+    "worldExplored": "{{percent}}% of the world explored",
+    "weeks": "weeks",
+    "months": "months",
+    "years": "years",
+    "avgTripDuration": "Avg. trip duration:",
+    "days": "days",
+    "totalDays": "Total days spent abroad:",
+    "inWeeks": "In weeks:",
+    "inMonths": "In months:",
+    "inYears": "In years:",
+    "trips": "trips",
+    "countries": "countries",
+    "cities": "CITIES",
+    "continents": "CONTINENTS",
+    "activity": "Activity",
+    "year": "Year",
+    "month": "Month",
+    "noTripData": "No trip data for this period",
+    "travelTime": "Travel Time",
+    "durationSuffix": "d",
+    "duration": "Duration",
+    "visits": "Visits",
+    "noCountriesVisited": "No countries visited yet",
+    "noCitiesVisited": "No cities visited yet",
+    "topCountries": "Top Countries",
+    "totalCountries": "Total Countries",
+    "topCities": "Top Cities",
+    "totalCities": "Total Cities",
+    "all": "ALL",
+    "allTimeLabel": "Show all-time metrics",
+    "metricsForYear": "Show metrics for {{year}}",
+    "filtersHint": "Filters the trip metrics to the selected time range",
+    "showChart": "Show {{mode}} chart",
+    "switchesChartHint": "Switches the chart grouping mode"
+  },
+  "continents": {
+    "africa": "Africa",
+    "antarctica": "Antarctica",
+    "asia": "Asia",
+    "europe": "Europe",
+    "northAmerica": "North America",
+    "southAmerica": "South America",
+    "oceania": "Oceania"
+  },
+  "map": {
+    "failedLoadData": "Failed to load map data. Please try again.",
+    "loadError": "Failed to load map data.",
+    "locationPermissionDenied": "Location unavailable. Enable location access in your device settings to center the map on your position.",
+    "worldButtonLabel": "World",
+    "citiesButtonLabel": "Cities",
+    "viewSelector": {
+      "eyebrow": "MAP VIEW",
+      "title": "Switch what the map focuses on",
+      "worldLabel": "World Map",
+      "worldDescription": "View and track visited countries",
+      "citiesLabel": "City Map",
+      "citiesDescription": "View specific cities you've visited"
+    },
+    "bottomSheet": {
+      "citiesLabel": "Cities",
+      "searchPlaceholder": "Search cities...",
+      "visited": "Visited",
+      "markAsVisited": "Mark as Visited",
+      "typeMinChars": "Type at least 3 characters",
+      "noCitiesFound": "No cities found",
+      "metricsLabel": "Open metrics for {{name}}",
+      "metricsLabelFallback": "Open country metrics",
+      "paginationError": "Failed to load more",
+      "paginationRetry": "Retry"
+    }
+  },
+  "ukMode": {
+    "eyebrow": "Regions & Borders",
+    "header": "Choose how you'd like to see the United Kingdom on maps and in stats.",
+    "subheader": "You can always change this in settings.",
+    "unifiedModeLabel": "Unified",
+    "splitModeLabel": "Split",
+    "unifiedSubtitle": "Shown and counted as one country",
+    "splitSubtitle": "England, Scotland, Wales, Northern Ireland are separate",
+    "toasts": {
+      "saved": "UK mode updated",
+      "failedSave": "Failed to save. Please try again."
+    },
+    "accessibility": {
+      "saveLabel": "Save UK mode preference",
+      "saveHint": "Saves your selection and returns to settings"
+    }
+  },
+  "track": {
+    "markCityNotVisited": "Mark city as not visited",
+    "markCityVisited": "Mark city as visited",
+    "toggleCityHint": "Toggles whether this city is marked as visited",
+    "loadingCities": "Loading cities\u2026",
+    "noCitiesMatchSearch": "No cities match your search",
+    "noCitiesForCountry": "No cities found for this country",
+    "visited": "Visited",
+    "markAsVisited": "Mark as Visited",
+    "citiesLabel": "Cities",
+    "searchCitiesPlaceholder": "Search cities...",
+    "openMetrics": "Open metrics for {{name}}",
+    "openMetricsHint": "Navigates to the detailed metrics screen for this country",
+    "markCountryNotVisited": "Mark {{name}} as not visited",
+    "markCountryVisited": "Mark {{name}} as visited",
+    "toggleCountryHint": "Toggles whether this country is marked as visited",
+    "percentExplored": "{{percent}}% explored",
+    "searchCountriesPlaceholder": "Search countries\u2026",
+    "loadingCountries": "Loading countries\u2026",
+    "unableToLoadDatabase": "Unable to load local database.",
+    "unableToLoadCountries": "Unable to load countries.",
+    "unableToLoadCities": "Unable to load cities.",
+    "noCountriesMatchSearch": "No countries match your search",
+    "markNotVisited": "Mark as not visited",
+    "markVisited": "Mark as visited"
+  },
+  "avatarActionSheet": {
+    "title": "Profile photo",
+    "subtitleUploading": "Uploading in progress. Photo actions are temporarily disabled.",
+    "subtitleHasAvatar": "Choose a replacement or remove the current picture.",
+    "subtitleNoAvatar": "Choose a photo from your library to update your profile.",
+    "chooseFromLibrary": "Choose from library",
+    "chooseHint": "Pick a new image from your device",
+    "removePhoto": "Remove photo",
+    "removeHint": "Revert back to your default avatar"
+  },
+  "web": {
+    "landing": {
+      "pageTitle": "GeoQuest — Track Your Adventures Across the Globe",
+      "metaDescription": "GeoQuest lets you mark visited countries, log trips, attach photos, and watch your personal world map come alive.",
+      "heroHeadline": "Track your adventures\nacross the globe.",
+      "heroSubtitle": "Mark every country and city you've visited, log trips with photos and notes, and watch your personal world map come alive.",
+      "comingSoon": "Coming soon to iOS and Android",
+      "downloadOnThe": "Coming soon",
+      "getItOn": "Download for",
+      "appStore": "iOS",
+      "googlePlay": "Android",
+      "appStoreA11y": "iOS \u2013 Coming soon",
+      "googlePlayA11y": "Download for Android",
+      "everythingYouNeed": "Everything you need",
+      "everythingSubtitle": "Your complete travel companion, built for explorers who want to remember every journey.",
+      "howItWorks": "How it works",
+      "getStarted": "Get started in minutes",
+      "ctaTitle": "Ready to map your world?",
+      "ctaSubtitle": "Join travellers who are tracking their adventures with GeoQuest.",
+      "features": {
+        "mapTitle": "Interactive World Map",
+        "mapBody": "Mark every country and city you've visited. Watch your coverage grow with each new adventure.",
+        "tripTitle": "Trip Journal",
+        "tripBody": "Log trips with dates, destinations, and personal notes. Build a timeline of your travel story.",
+        "photoTitle": "Photo Gallery",
+        "photoBody": "Attach your favourite photos to any trip. Relive the moments that made each journey unforgettable.",
+        "statsTitle": "Travel Stats",
+        "statsBody": "Track how much of the world you've explored with detailed statistics and progress breakdowns."
+      },
+      "steps": {
+        "step1Title": "Create an account",
+        "step1Body": "Sign up in seconds and set up your traveller profile.",
+        "step2Title": "Log your trips",
+        "step2Body": "Add the countries and cities you've been to — past or present.",
+        "step3Title": "Watch your map light up",
+        "step3Body": "See your world map fill with colour as your travel story grows."
+      }
+    },
+    "nav": {
+      "homeLabel": "GeoQuest Home",
+      "terms": "Terms",
+      "privacy": "Privacy",
+      "contact": "Contact",
+      "languageSwitcherLabel": "Language"
+    },
+    "footer": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "contact": "Contact",
+      "copyright": "© {{year}} GeoQuest. All rights reserved."
+    },
+    "contact": {
+      "pageTitle": "Contact — GeoQuest",
+      "metaDescription": "Get in touch with the GeoQuest team for support, bug reports, or feedback.",
+      "title": "Get in Touch",
+      "subtitle": "We're here to help with questions, bug reports, and feedback.",
+      "eyebrow": "Support & Feedback",
+      "cardHeading": "Send us an email",
+      "cardBodyPrefix": "We strive to respond to all inquiries within",
+      "cardBodyHighlight": "24–48 business hours",
+      "agreeText": "By reaching out you agree to our",
+      "privacyPolicy": "Privacy Policy",
+      "termsConditions": "Terms & Conditions"
+    },
+    "legal": {
+      "privacyPolicyTitle": "Privacy Policy",
+      "privacyEffectiveDate": "January 1, 2026",
+      "termsTitle": "Terms & Conditions",
+      "termsEffectiveDate": "January 1, 2025",
+      "backToHome": "← Back to Home",
+      "effectiveAsOf": "Effective as of {{date}}"
+    }
+  }
+}
